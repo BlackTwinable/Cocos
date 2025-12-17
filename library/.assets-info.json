@@ -1,0 +1,216 @@
+{
+  "version": "1.0.1",
+  "map": {
+    "resources.meta": {
+      "time": 1764854803934.6873
+    },
+    "resources": {
+      "time": 1764861845311.1167,
+      "uuid": "d6830272-d97c-4c5e-8c9b-9e23b59ba247"
+    },
+    "scenes.meta": {
+      "time": 1764854873052.8281
+    },
+    "scenes": {
+      "time": 1764854888418.7126,
+      "uuid": "5dcf5c39-6afe-4583-ab34-f44617353707"
+    },
+    "scenes/main.scene.meta": {
+      "time": 1764854888418.8552
+    },
+    "scenes/main.scene": {
+      "time": 1764854888416.8882,
+      "uuid": "805c919f-5b18-43e8-ab06-c23eb2a44a84"
+    },
+    "sprites.meta": {
+      "time": 1764854988212.8467
+    },
+    "sprites": {
+      "time": 1764861519410.5054,
+      "uuid": "c8d5bcf3-ae35-40c8-8390-ed1be9b05cb8"
+    },
+    "sprites/background.png.meta": {
+      "time": 1764854998442.1433
+    },
+    "sprites/background.png": {
+      "time": 1764854998439.685,
+      "uuid": "e97c7efc-5ae7-49a7-95a1-df535f9c4fcb"
+    },
+    "sprites/logo.png.meta": {
+      "time": 1764855273368.3584
+    },
+    "sprites/logo.png": {
+      "time": 1764855273366.3782,
+      "uuid": "7c320873-1a7b-4dd1-95ed-1914de855a49"
+    },
+    "sprites/start.png.meta": {
+      "time": 1764855273389.5554
+    },
+    "sprites/start.png": {
+      "time": 1764855273388.0745,
+      "uuid": "f3f61ef9-1ff6-4ef6-87b5-c9b6afe138b3"
+    },
+    "sprites/frame.meta": {
+      "time": 1764859312468.6726
+    },
+    "sprites/frame": {
+      "time": 1764859324775.22,
+      "uuid": "e3860b18-5a12-4630-b858-f3a24a65fe6e"
+    },
+    "sprites/frame/mainReelsBg_9p.png.meta": {
+      "time": 1764859324634.1104
+    },
+    "sprites/frame/mainReelsBg_9p.png": {
+      "time": 1764859324631.624,
+      "uuid": "a3acac49-cace-4316-a3b1-21d827c3965e"
+    },
+    "sprites/frame/reelFrame_bottom.png.meta": {
+      "time": 1764859324647.641
+    },
+    "sprites/frame/reelFrame_bottom.png": {
+      "time": 1764859324646.6416,
+      "uuid": "4847b65c-9752-4ef4-9efc-1b16f8304fee"
+    },
+    "sprites/frame/reelFrame_left.png.meta": {
+      "time": 1764859324662.0483
+    },
+    "sprites/frame/reelFrame_left.png": {
+      "time": 1764859324660.0415,
+      "uuid": "397da030-f17f-46f4-a095-ac8493d8d817"
+    },
+    "sprites/frame/reelFrame_right.png.meta": {
+      "time": 1764859324733.0288
+    },
+    "sprites/frame/reelFrame_right.png": {
+      "time": 1764859324731.4163,
+      "uuid": "fef86ee9-220a-4d82-a7f3-2d3a71c9bc0d"
+    },
+    "sprites/frame/reelFrame_top.png.meta": {
+      "time": 1764859324775.2773
+    },
+    "sprites/frame/reelFrame_top.png": {
+      "time": 1764859324774.1104,
+      "uuid": "e5361443-1452-4f77-8e03-1903efa2ad82"
+    },
+    "sprites/symbols.meta": {
+      "time": 1764861519411.7544
+    },
+    "sprites/symbols": {
+      "time": 1764861532897.7063,
+      "uuid": "50117069-a649-42dc-a8cc-650f3da49f68"
+    },
+    "sprites/symbols/icon_1.png.meta": {
+      "time": 1764861532857.858
+    },
+    "sprites/symbols/icon_1.png": {
+      "time": 1764861532855.7935,
+      "uuid": "16c3e5b8-af70-4571-8f89-ee0fc610992a"
+    },
+    "sprites/symbols/icon_2.png.meta": {
+      "time": 1764861532873.8596
+    },
+    "sprites/symbols/icon_2.png": {
+      "time": 1764861532873.032,
+      "uuid": "3ac470a8-ed20-4d16-af63-4071fda49baa"
+    },
+    "sprites/symbols/icon_3.png.meta": {
+      "time": 1764861532882.1104
+    },
+    "sprites/symbols/icon_3.png": {
+      "time": 1764861532881.5327,
+      "uuid": "0859c662-4ba1-49e4-9312-f0de42aefcc0"
+    },
+    "sprites/symbols/icon_4.png.meta": {
+      "time": 1764861532897.7769
+    },
+    "sprites/symbols/icon_4.png": {
+      "time": 1764861532897.0112,
+      "uuid": "5dad6c58-9888-45de-928d-3c0fac7f48dc"
+    },
+    "scripts.meta": {
+      "time": 1764863105432.47
+    },
+    "scripts": {
+      "time": 1765906066544.8276,
+      "uuid": "f0a07dd6-6daf-45a5-b305-3d590847af8d"
+    },
+    "scripts/Main.ts.meta": {
+      "time": 1764863118804.13
+    },
+    "scripts/Main.ts": {
+      "time": 1765906230997.5364,
+      "uuid": "27950da1-7bae-4f4d-92f0-16907272fe63"
+    },
+    "scripts/MockApi.ts.meta": {
+      "time": 1764863135752.652
+    },
+    "scripts/MockApi.ts": {
+      "time": 1764863135751.8308,
+      "uuid": "c484246b-8c83-46cf-bbcc-887d626442a2"
+    },
+    "scripts/PlayButton.ts.meta": {
+      "time": 1764863135757.6982
+    },
+    "scripts/PlayButton.ts": {
+      "time": 1764863135756.5144,
+      "uuid": "19d4c80a-ab13-43f5-a883-e0fb4c248829"
+    },
+    "scripts/ReelController.ts.meta": {
+      "time": 1764863135761.6606
+    },
+    "scripts/ReelController.ts": {
+      "time": 1764863135761.14,
+      "uuid": "be39383e-ced8-4f84-938f-e47f852842da"
+    },
+    "scripts/UIController.ts.meta": {
+      "time": 1764863135776.4204
+    },
+    "scripts/UIController.ts": {
+      "time": 1765905776857.211,
+      "uuid": "d47e3b18-2213-4045-94cd-658dbd0797d7"
+    },
+    "scripts/WinEffectController.ts.meta": {
+      "time": 1764863135779.6816
+    },
+    "scripts/WinEffectController.ts": {
+      "time": 1764863135779.22,
+      "uuid": "d08c504f-dc50-4013-b433-7f0e9225c160"
+    },
+    "scaleAnimation.anim.meta": {
+      "time": 1764864632094.9214
+    },
+    "scaleAnimation.anim": {
+      "time": 1764864632089.9514,
+      "uuid": "db725160-5dbe-45cc-add7-029018c66ece"
+    },
+    "scripts/PlusBttn.ts.meta": {
+      "time": 1764872085384.4263
+    },
+    "scripts/PlusBttn.ts": {
+      "time": 1765801886684.8953,
+      "uuid": "a81dfafb-1e0d-4777-bff7-4f0aadf67320"
+    },
+    "scene.scene": {
+      "time": 1765906039874.8057,
+      "uuid": "341f67fe-320a-40e6-9b56-7cf1f5e1451e"
+    },
+    "scene.scene.meta": {
+      "time": 1764942739933.9683
+    },
+    "scripts/MinusBttn.ts.meta": {
+      "time": 1765801833989.6602
+    },
+    "scripts/MinusBttn.ts": {
+      "time": 1765801908937.1785,
+      "uuid": "149b5c43-7651-4bb7-9a6c-506e0a3f4f80"
+    },
+    "scripts/WinLines.ts.meta": {
+      "time": 1765906066546.2046
+    },
+    "scripts/WinLines.ts": {
+      "time": 1765906149543.335,
+      "uuid": "03f56a32-1900-4cd6-a201-267324e1572a"
+    }
+  },
+  "missing": {}
+}

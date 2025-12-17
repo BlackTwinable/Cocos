@@ -1,0 +1,37 @@
+{
+    "version": "1.0.1",
+    "data": {
+        "paths": [
+            "resources",
+            "scenes",
+            "scripts",
+            "sprites",
+            "sprites/frame",
+            "sprites/symbols",
+            "scaleAnimation.anim",
+            "scene.scene",
+            "scenes/main.scene",
+            "scripts/Main.ts",
+            "scripts/MockApi.ts",
+            "scripts/PlayButton.ts",
+            "scripts/PlusBttn.ts",
+            "scripts/ReelController.ts",
+            "scripts/UIController.ts",
+            "scripts/WinEffectController.ts",
+            "sprites/background.png",
+            "sprites/logo.png",
+            "sprites/start.png",
+            "sprites/frame/mainReelsBg_9p.png",
+            "sprites/frame/reelFrame_bottom.png",
+            "sprites/frame/reelFrame_left.png",
+            "sprites/frame/reelFrame_right.png",
+            "sprites/frame/reelFrame_top.png",
+            "sprites/symbols/icon_1.png",
+            "sprites/symbols/icon_2.png",
+            "sprites/symbols/icon_3.png",
+            "sprites/symbols/icon_4.png",
+            "scripts/MinusBttn.ts",
+            "scripts/WinLines.ts"
+        ]
+    }
+}
